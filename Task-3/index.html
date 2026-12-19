@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Task 3 | Advanced Styling and JavaScript</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav container">
+      <a class="logo" href="#">Web<span>Lab</span></a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">☰</button>
+      <div class="nav-links" id="navLinks">
+        <a href="#quiz">Quiz</a><a href="#gallery">Gallery</a><a href="#api">API Demo</a>
+      </div>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <p class="eyebrow">APEXPLANET • TASK 3</p>
+      <h1>Advanced Styling &amp; JavaScript</h1>
+      <p>A responsive webpage with an interactive quiz, image carousel and live API data.</p>
+      <a class="primary-btn" href="#quiz">Explore features</a>
+    </section>
+
+    <section class="section" id="quiz">
+      <div class="section-heading"><p class="eyebrow">FEATURE 01</p><h2>Quick JavaScript Quiz</h2></div>
+      <div class="panel quiz-panel">
+        <p class="question" id="question">Which language is used to add interactivity to a webpage?</p>
+        <div class="answers" id="answers"></div>
+        <p class="feedback" id="feedback" aria-live="polite"></p>
+        <div class="quiz-footer"><span id="quizProgress">Question 1 of 3</span><button class="primary-btn" id="nextQuestion" disabled>Next question</button></div>
+      </div>
+    </section>
+
+    <section class="section" id="gallery">
+      <div class="section-heading"><p class="eyebrow">FEATURE 02</p><h2>Image Carousel</h2></div>
+      <div class="carousel panel">
+        <img id="carouselImage" src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=1200&q=80" alt="Laptop and web development workspace">
+        <div class="carousel-caption"><span id="imageCaption">Creative workspace</span><div><button id="previousImage" aria-label="Previous image">←</button><button id="nextImage" aria-label="Next image">→</button></div></div>
+        <div class="dots" id="carouselDots"></div>
+      </div>
+    </section>
+
+    <section class="section" id="api">
+      <div class="section-heading"><p class="eyebrow">FEATURE 03</p><h2>Fetch Data from an API</h2></div>
+      <div class="panel api-panel">
+        <div><h3>Programming joke</h3><p id="jokeText">Click the button to fetch a random joke from a public API.</p></div>
+        <button class="primary-btn" id="getJoke">Get a joke</button>
+      </div>
+    </section>
+  </main>
+
+  <footer><p>Built with HTML, CSS and JavaScript • ApexPlanet Task 3</p></footer>
+  <script src="script.js"></script>
+</body>
+</html>
